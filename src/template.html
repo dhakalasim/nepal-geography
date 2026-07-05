@@ -1,0 +1,820 @@
+<title>Nepal — Political Geography Atlas</title>
+<style>
+  :root{
+    --paper:#f3f3ef;
+    --surface:#fbfbf9;
+    --ink:#15150f;
+    --ink-2:#4c4b44;
+    --ink-3:#84827a;
+    --line:#d8d6cc;
+    --accent:#9c2a3a;
+    --accent-ink:#fff8f6;
+    --ring:rgba(21,21,15,0.12);
+    --stroke:#26261d;
+    --stroke-soft:rgba(38,38,29,0.35);
+    --hover-glow:#15150f;
+    --chip:#eceae1;
+    --shadow:0 10px 30px rgba(20,20,10,0.10), 0 2px 8px rgba(20,20,10,0.06);
+
+    --p1:#2a78d6; --p2:#1baf7a; --p3:#eda100; --p4:#008300; --p5:#4a3aa7; --p6:#e34948; --p7:#e87ba4;
+    --t-gaun:#2a78d6; --t-nagar:#1baf7a; --t-upamaha:#eda100; --t-maha:#e34948;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#111310;
+      --surface:#191b17;
+      --ink:#f3f2ec;
+      --ink-2:#c3c2b7;
+      --ink-3:#8b897f;
+      --line:#33352e;
+      --accent:#e2707c;
+      --accent-ink:#241012;
+      --ring:rgba(255,255,255,0.10);
+      --stroke:#e8e6dc;
+      --stroke-soft:rgba(232,230,220,0.28);
+      --hover-glow:#f3f2ec;
+      --chip:#232620;
+      --shadow:0 10px 30px rgba(0,0,0,0.45), 0 2px 8px rgba(0,0,0,0.3);
+
+      --p1:#3987e5; --p2:#199e70; --p3:#c98500; --p4:#1c9a1c; --p5:#9085e9; --p6:#e66767; --p7:#d55181;
+      --t-gaun:#3987e5; --t-nagar:#199e70; --t-upamaha:#c98500; --t-maha:#e66767;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#111310; --surface:#191b17; --ink:#f3f2ec; --ink-2:#c3c2b7; --ink-3:#8b897f;
+    --line:#33352e; --accent:#e2707c; --accent-ink:#241012; --ring:rgba(255,255,255,0.10);
+    --stroke:#e8e6dc; --stroke-soft:rgba(232,230,220,0.28); --hover-glow:#f3f2ec; --chip:#232620;
+    --shadow:0 10px 30px rgba(0,0,0,0.45), 0 2px 8px rgba(0,0,0,0.3);
+    --p1:#3987e5; --p2:#199e70; --p3:#c98500; --p4:#1c9a1c; --p5:#9085e9; --p6:#e66767; --p7:#d55181;
+    --t-gaun:#3987e5; --t-nagar:#199e70; --t-upamaha:#c98500; --t-maha:#e66767;
+  }
+  :root[data-theme="light"]{
+    --paper:#f3f3ef; --surface:#fbfbf9; --ink:#15150f; --ink-2:#4c4b44; --ink-3:#84827a;
+    --line:#d8d6cc; --accent:#9c2a3a; --accent-ink:#fff8f6; --ring:rgba(21,21,15,0.12);
+    --stroke:#26261d; --stroke-soft:rgba(38,38,29,0.35); --hover-glow:#15150f; --chip:#eceae1;
+    --shadow:0 10px 30px rgba(20,20,10,0.10), 0 2px 8px rgba(20,20,10,0.06);
+    --p1:#2a78d6; --p2:#1baf7a; --p3:#eda100; --p4:#008300; --p5:#4a3aa7; --p6:#e34948; --p7:#e87ba4;
+    --t-gaun:#2a78d6; --t-nagar:#1baf7a; --t-upamaha:#eda100; --t-maha:#e34948;
+  }
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:-apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height:1.45;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    font-weight:600;
+    text-wrap:balance;
+    margin:0;
+  }
+  .tnum{ font-variant-numeric:tabular-nums; }
+  a{color:inherit;}
+
+  .app{
+    max-width:1500px;
+    margin:0 auto;
+    padding:22px 22px 40px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    min-height:100vh;
+  }
+
+  header.top{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:24px;
+    flex-wrap:wrap;
+    border-bottom:1px solid var(--line);
+    padding-bottom:14px;
+  }
+  .title-block{ display:flex; flex-direction:column; gap:4px; min-width:280px; }
+  .eyebrow{
+    font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); font-weight:700;
+  }
+  h1{ font-size:30px; }
+  .subtitle{ color:var(--ink-2); font-size:13.5px; max-width:52ch; }
+
+  .search-wrap{ display:flex; flex-direction:column; gap:6px; min-width:260px; }
+  .search-wrap label{ font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-3); }
+  input#search{
+    font:inherit; font-size:14px;
+    padding:9px 12px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:var(--surface);
+    color:var(--ink);
+    width:280px;
+    max-width:100%;
+  }
+  input#search:focus{ outline:2px solid var(--accent); outline-offset:1px; }
+
+  .stats-row{
+    display:flex; gap:22px; flex-wrap:wrap; padding:2px 2px 0;
+  }
+  .stat{ display:flex; flex-direction:column; gap:1px; }
+  .stat b{ font-size:19px; font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif; }
+  .stat span{ font-size:10.5px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-3); }
+
+  .breadcrumb{
+    display:flex; align-items:center; gap:6px; font-size:13px; color:var(--ink-2); flex-wrap:wrap;
+  }
+  .breadcrumb button{
+    font:inherit; font-size:13px; background:none; border:none; color:var(--ink-2); cursor:pointer; padding:3px 7px; border-radius:6px;
+  }
+  .breadcrumb button:hover{ background:var(--chip); color:var(--ink); }
+  .breadcrumb button.current{ color:var(--ink); font-weight:700; }
+  .breadcrumb .sep{ color:var(--ink-3); }
+
+  .layout{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 380px;
+    gap:16px;
+    align-items:start;
+  }
+  @media (max-width:920px){
+    .layout{ grid-template-columns:1fr; }
+  }
+
+  .map-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    box-shadow:var(--shadow);
+    padding:10px;
+    position:relative;
+    overflow:hidden;
+  }
+  .map-toolbar{
+    display:flex; justify-content:space-between; align-items:center; padding:4px 8px 8px;
+    font-size:12px; color:var(--ink-3);
+  }
+  .map-toolbar .hint{ display:flex; gap:14px; flex-wrap:wrap; }
+  .zoom-controls{ display:flex; gap:6px; }
+  .zoom-controls button{
+    width:26px;height:26px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+    font-size:15px; cursor:pointer; display:flex;align-items:center;justify-content:center;
+  }
+  .zoom-controls button:hover{ background:var(--chip); }
+
+  #map-container{
+    position:relative;
+    width:100%;
+    aspect-ratio:4/5;
+    background:
+      radial-gradient(ellipse at 30% 20%, color-mix(in oklab, var(--p1) 6%, transparent), transparent 60%),
+      var(--paper);
+    border-radius:10px;
+    overflow:hidden;
+    cursor:grab;
+    touch-action:none;
+  }
+  #map-container.panning{ cursor:grabbing; }
+  #map-svg{ width:100%; height:100%; display:block; }
+
+  path.feature{
+    stroke:var(--stroke-soft);
+    stroke-width:0.9;
+    vector-effect:non-scaling-stroke;
+    transition:filter .12s ease, opacity .12s ease;
+    cursor:pointer;
+  }
+  path.feature:hover{ filter:brightness(1.08) saturate(1.08); }
+  path.feature.is-selected{
+    stroke:var(--accent);
+    stroke-width:2.4;
+  }
+
+  .legend{
+    position:absolute; left:18px; bottom:16px;
+    background:color-mix(in oklab, var(--surface) 88%, transparent);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:9px 12px;
+    font-size:11.5px;
+    color:var(--ink-2);
+    max-width:230px;
+    backdrop-filter:blur(3px);
+  }
+  .legend .lg-title{ font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-3); margin-bottom:6px; }
+  .legend-row{ display:flex; align-items:center; gap:7px; padding:1.5px 0; }
+  .legend-swatch{ width:11px;height:11px;border-radius:3px;flex:none; box-shadow:0 0 0 1px var(--ring) inset; }
+
+  #tooltip{
+    position:fixed; pointer-events:none; z-index:50;
+    background:var(--ink); color:var(--paper);
+    padding:6px 10px; border-radius:7px; font-size:12.5px;
+    box-shadow:var(--shadow);
+    transform:translate(-50%,-130%);
+    white-space:nowrap;
+    opacity:0; transition:opacity .08s ease;
+  }
+  :root[data-theme="dark"] #tooltip, @media (prefers-color-scheme:dark){ #tooltip{ } }
+  #tooltip.show{ opacity:1; }
+  #tooltip b{ font-weight:700; }
+  #tooltip .sub{ opacity:0.75; font-size:11px; }
+
+  .panel{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    box-shadow:var(--shadow);
+    padding:20px 20px 18px;
+    min-height:420px;
+    max-height:calc(100vh - 40px);
+    overflow-y:auto;
+  }
+  .panel-kicker{ font-size:10.5px; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent); font-weight:700; margin-bottom:3px;}
+  .panel h2{ font-size:22px; margin-bottom:2px; }
+  .panel .np{ color:var(--ink-3); font-size:13px; margin-bottom:10px;}
+  .kv-grid{ display:grid; grid-template-columns:1fr 1fr; gap:8px 14px; margin:12px 0; }
+  .kv{ border-top:1px solid var(--line); padding-top:6px; }
+  .kv span{ display:block; font-size:10px; text-transform:uppercase; letter-spacing:0.07em; color:var(--ink-3); margin-bottom:2px; }
+  .kv b{ font-size:14.5px; }
+  .section-label{ font-size:11px; text-transform:uppercase; letter-spacing:0.09em; color:var(--ink-3); margin:16px 0 6px; }
+  .chips{ display:flex; flex-wrap:wrap; gap:6px; }
+  .chip{ background:var(--chip); color:var(--ink-2); border-radius:999px; padding:4px 10px; font-size:12px; }
+  .culture-note{ font-size:13.5px; color:var(--ink-2); margin:2px 0 0; }
+  .child-list{ display:flex; flex-direction:column; gap:2px; margin-top:2px; max-height:230px; overflow-y:auto; padding-right:2px;}
+  .child-list button{
+    font:inherit; text-align:left; background:none; border:none; cursor:pointer;
+    padding:6px 8px; border-radius:7px; color:var(--ink); font-size:13px;
+    display:flex; justify-content:space-between; gap:8px;
+  }
+  .child-list button:hover{ background:var(--chip); }
+  .child-list button .muted{ color:var(--ink-3); font-size:11.5px; white-space:nowrap;}
+  .ward-list{ display:flex; flex-wrap:wrap; gap:5px; margin-top:4px;}
+  .ward-chip{ background:var(--chip); border-radius:6px; padding:3px 8px; font-size:11.5px; color:var(--ink-2); }
+  .note-box{
+    background:color-mix(in oklab, var(--accent) 9%, var(--surface));
+    border:1px solid color-mix(in oklab, var(--accent) 30%, var(--line));
+    border-radius:9px; padding:10px 12px; font-size:12.5px; color:var(--ink-2); margin-top:10px;
+  }
+  .empty-state{ color:var(--ink-2); font-size:14px; }
+  .empty-state ul{ padding-left:18px; margin:10px 0; font-size:13.5px; }
+  .empty-state li{ margin-bottom:5px; }
+  .back-link{
+    display:inline-flex; align-items:center; gap:4px; font-size:12.5px; color:var(--ink-3); background:none; border:none; cursor:pointer; padding:0 0 8px;
+  }
+  .back-link:hover{ color:var(--accent); }
+
+  footer.foot{
+    font-size:11.5px; color:var(--ink-3); border-top:1px solid var(--line); padding-top:12px; line-height:1.6;
+  }
+  footer.foot b{ color:var(--ink-2); }
+</style>
+
+<div class="app">
+  <header class="top">
+    <div class="title-block">
+      <span class="eyebrow">Federal Democratic Republic of Nepal</span>
+      <h1>Political Geography Atlas</h1>
+      <p class="subtitle">Every province, district and local level, drawn to its real administrative border. Click to drill down, hover for names, search to jump anywhere.</p>
+    </div>
+    <div class="search-wrap">
+      <label for="search">Jump to a place</label>
+      <input id="search" list="search-list" placeholder="e.g. Rolpa, Pokhara Metropolitan City…" autocomplete="off"/>
+      <datalist id="search-list"></datalist>
+    </div>
+  </header>
+
+  <div class="stats-row" id="stats-row"></div>
+
+  <div class="breadcrumb" id="breadcrumb"></div>
+
+  <div class="layout">
+    <div class="map-card">
+      <div class="map-toolbar">
+        <div class="hint" id="map-hint">Click a province to open its districts</div>
+        <div class="zoom-controls">
+          <button id="zoom-out" title="Zoom out">–</button>
+          <button id="zoom-in" title="Zoom in">+</button>
+          <button id="zoom-reset" title="Reset view">⤢</button>
+        </div>
+      </div>
+      <div id="map-container">
+        <svg id="map-svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
+          <g id="layer-features"></g>
+        </svg>
+        <div class="legend" id="legend" style="display:none;"></div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel"></div>
+  </div>
+
+  <footer class="foot">
+    <b>On the data:</b> province and district borders and the 753 local-level (municipality) boundaries are drawn from open administrative-boundary datasets published after Nepal's 2015 federal restructuring. Area, population and ethnic/cultural notes at the province and district level draw on Nepal's 2021 National Population and Housing Census and are meant as a study aid, not an official record — verify exact figures with the National Statistics Office and Election Commission of Nepal before using them in official political work.
+    Ward-level boundaries and ethnic breakdowns are not published anywhere as open geodata, so wards are listed by number only rather than shown as invented shapes or statistics.
+  </footer>
+</div>
+
+<div id="tooltip"></div>
+
+<script id="map-data" type="application/json">/*__MAP_DATA__*/</script>
+<script>
+(function(){
+  "use strict";
+  const DATA = JSON.parse(document.getElementById('map-data').textContent);
+  const PROVINCES = DATA.provinces;
+  const DISTRICTS = DATA.districts;
+  const MUNIS = DATA.municipalities;
+
+  const byId = (arr) => Object.fromEntries(arr.map(x=>[x.id,x]));
+  const PROVINCE_BY_ID = byId(PROVINCES);
+  const DISTRICT_BY_ID = byId(DISTRICTS);
+  const MUNI_BY_ID = byId(MUNIS);
+
+  const TYPE_LABEL = {
+    Gaunpalika:"Rural Municipality", Nagarpalika:"Municipality",
+    Upamahanagarpalika:"Sub-Metropolitan City", Mahanagarpalika:"Metropolitan City"
+  };
+  const TYPE_COLOR_VAR = {
+    Gaunpalika:"--t-gaun", Nagarpalika:"--t-nagar",
+    Upamahanagarpalika:"--t-upamaha", Mahanagarpalika:"--t-maha"
+  };
+  const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+  // ---------- geometry helpers ----------
+  function unionBBox(list){
+    let x0=1e18,y0=1e18,x1=-1e18,y1=-1e18;
+    for(const f of list){
+      const [a,b,c,d]=f.bbox;
+      x0=Math.min(x0,a); y0=Math.min(y0,b); x1=Math.max(x1,c); y1=Math.max(y1,d);
+    }
+    return [x0,y0,x1,y1];
+  }
+  function padBBox(bb, padFrac){
+    const [x0,y0,x1,y1]=bb;
+    const w=x1-x0, h=y1-y0;
+    const px = w*padFrac, py = h*padFrac;
+    return {x:x0-px, y:y0-py, w:w+2*px, h:h+2*py};
+  }
+  const COUNTRY_BBOX = unionBBox(PROVINCES);
+
+  function hexToRgb(hex){
+    const m = hex.replace('#','');
+    return [parseInt(m.slice(0,2),16), parseInt(m.slice(2,4),16), parseInt(m.slice(4,6),16)];
+  }
+  function rgbToHex(r,g,b){
+    const h = v => Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0');
+    return '#'+h(r)+h(g)+h(b);
+  }
+  function mix(hexA, hexB, t){
+    const a=hexToRgb(hexA), b=hexToRgb(hexB);
+    return rgbToHex(a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t, a[2]+(b[2]-a[2])*t);
+  }
+
+  const PROVINCE_COLOR = (pid) => cssVar('--p'+pid);
+
+  // ---------- state ----------
+  let state = { level:'country', provinceId:null, districtId:null, selected:null };
+  let currentVB = padBBox(COUNTRY_BBOX, 0.045);
+
+  const svg = document.getElementById('map-svg');
+  const layer = document.getElementById('layer-features');
+  const container = document.getElementById('map-container');
+  const tooltip = document.getElementById('tooltip');
+  const legend = document.getElementById('legend');
+  const mapHint = document.getElementById('map-hint');
+
+  function setViewBox(vb){
+    currentVB = vb;
+    svg.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+  }
+  setViewBox(currentVB);
+
+  function easeInOutCubic(p){ return p<0.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+  let tweenToken = 0;
+  function tweenTo(vb, duration=520){
+    const myToken = ++tweenToken;
+    const start = {...currentVB};
+    const t0 = performance.now();
+    function step(now){
+      if(myToken!==tweenToken) return;
+      let p = Math.min(1, (now-t0)/duration);
+      const e = easeInOutCubic(p);
+      setViewBox({
+        x:start.x+(vb.x-start.x)*e,
+        y:start.y+(vb.y-start.y)*e,
+        w:start.w+(vb.w-start.w)*e,
+        h:start.h+(vb.h-start.h)*e,
+      });
+      if(p<1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  // ---------- rendering ----------
+  function currentFeatures(){
+    if(state.level==='country') return {list:PROVINCES, kind:'province'};
+    if(state.level==='province') return {list:DISTRICTS.filter(d=>d.province_id===state.provinceId), kind:'district'};
+    if(state.level==='district') return {list:MUNIS.filter(m=>m.district_id===state.districtId), kind:'municipality'};
+  }
+
+  function colorFor(kind, feature, idx){
+    if(kind==='province') return PROVINCE_COLOR(feature.id);
+    if(kind==='district'){
+      const base = PROVINCE_COLOR(feature.province_id);
+      return idx%2===0 ? mix(base, '#ffffff', 0.16) : mix(base, '#000000', 0.10);
+    }
+    if(kind==='municipality'){
+      return cssVar(TYPE_COLOR_VAR[feature.type]) || '#999';
+    }
+  }
+
+  function render(){
+    const {list, kind} = currentFeatures();
+    layer.innerHTML = '';
+    list.forEach((f, idx)=>{
+      const p = document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d', f.path);
+      p.setAttribute('class','feature');
+      p.setAttribute('fill', colorFor(kind, f, idx));
+      p.dataset.id = f.id;
+      p.dataset.kind = kind;
+      if(state.selected && state.selected.id===f.id) p.classList.add('is-selected');
+      p.addEventListener('pointerenter', ()=>showTooltip(kind, f));
+      p.addEventListener('pointermove', moveTooltip);
+      p.addEventListener('pointerleave', hideTooltip);
+      p.addEventListener('click', (ev)=>{
+        if(wasDragged) return;
+        hideTooltip();
+        onFeatureClick(kind, f);
+      });
+      layer.appendChild(p);
+    });
+    renderLegend(kind);
+    renderBreadcrumb();
+    renderHint(kind);
+  }
+
+  function renderHint(kind){
+    if(state.level==='country') mapHint.textContent = 'Click a province to open its districts';
+    else if(state.level==='province') mapHint.textContent = 'Click a district to open its local levels (municipalities)';
+    else mapHint.textContent = 'Click a local level to see its wards and details · scroll to zoom, drag to pan';
+  }
+
+  function renderLegend(kind){
+    if(kind==='province'){
+      legend.style.display='block';
+      legend.innerHTML = '<div class="lg-title">Provinces</div>' + PROVINCES.map(p=>
+        `<div class="legend-row"><span class="legend-swatch" style="background:${PROVINCE_COLOR(p.id)}"></span>${p.official_name||p.name}</div>`
+      ).join('');
+    } else if(kind==='municipality'){
+      legend.style.display='block';
+      legend.innerHTML = '<div class="lg-title">Local level type</div>' + Object.entries(TYPE_LABEL).map(([k,label])=>
+        `<div class="legend-row"><span class="legend-swatch" style="background:${cssVar(TYPE_COLOR_VAR[k])}"></span>${label}</div>`
+      ).join('');
+    } else {
+      legend.style.display='none';
+      legend.innerHTML='';
+    }
+  }
+
+  function renderBreadcrumb(){
+    const bc = document.getElementById('breadcrumb');
+    const parts = [];
+    parts.push(`<button class="${state.level==='country'?'current':''}" data-goto="country">Nepal</button>`);
+    if(state.provinceId){
+      const prov = PROVINCE_BY_ID[state.provinceId];
+      parts.push('<span class="sep">›</span>');
+      parts.push(`<button class="${state.level==='province'?'current':''}" data-goto="province:${state.provinceId}">${prov.official_name||prov.name}</button>`);
+    }
+    if(state.districtId){
+      const dist = DISTRICT_BY_ID[state.districtId];
+      parts.push('<span class="sep">›</span>');
+      parts.push(`<button class="current" data-goto="district:${state.districtId}">${dist.name} District</button>`);
+    }
+    bc.innerHTML = parts.join('');
+    bc.querySelectorAll('button').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const v = btn.dataset.goto;
+        if(v==='country') goCountry();
+        else if(v.startsWith('province:')) goProvince(v.split(':')[1], true);
+        else if(v.startsWith('district:')) goDistrict(v.split(':')[1], true);
+      });
+    });
+  }
+
+  // ---------- tooltip ----------
+  function showTooltip(kind, f){
+    let html = `<b>${f.name}${kind==='province'?' Province':''}</b>`;
+    if(kind==='district') html += `<div class="sub">District · HQ ${f.hq||'—'}</div>`;
+    if(kind==='municipality') html += `<div class="sub">${TYPE_LABEL[f.type]||f.type} · ${f.wards||'?'} wards</div>`;
+    if(kind==='province') html += `<div class="sub">Capital ${f.capital||'—'}</div>`;
+    tooltip.innerHTML = html;
+    tooltip.classList.add('show');
+  }
+  function moveTooltip(ev){
+    tooltip.style.left = ev.clientX+'px';
+    tooltip.style.top = ev.clientY+'px';
+  }
+  function hideTooltip(){ tooltip.classList.remove('show'); }
+
+  // ---------- navigation ----------
+  function goCountry(){
+    state = {level:'country', provinceId:null, districtId:null, selected:null};
+    render();
+    tweenTo(padBBox(COUNTRY_BBOX,0.045));
+    renderPanelCountry();
+  }
+  function goProvince(pid, keepTween){
+    const prov = PROVINCE_BY_ID[pid];
+    state = {level:'province', provinceId:pid, districtId:null, selected:{level:'province',id:pid}};
+    render();
+    tweenTo(padBBox(prov.bbox, 0.10));
+    renderPanelProvince(prov);
+  }
+  function goDistrict(did, keepTween){
+    const dist = DISTRICT_BY_ID[did];
+    state = {level:'district', provinceId:dist.province_id, districtId:did, selected:{level:'district',id:did}};
+    render();
+    tweenTo(padBBox(dist.bbox, 0.14));
+    renderPanelDistrict(dist);
+  }
+  function selectMunicipality(m){
+    state.selected = {level:'municipality', id:m.id};
+    render();
+    tweenTo(padBBox(m.bbox, 0.55));
+    renderPanelMunicipality(m);
+  }
+
+  function onFeatureClick(kind, f){
+    if(kind==='province') goProvince(f.id);
+    else if(kind==='district') goDistrict(f.id);
+    else if(kind==='municipality') selectMunicipality(f);
+  }
+
+  // ---------- panel ----------
+  const panel = document.getElementById('panel');
+
+  function fmtNum(n){ return (n===null||n===undefined) ? '—' : Number(n).toLocaleString('en-US'); }
+  function fmtArea(n){ return (n===null||n===undefined) ? '—' : Number(n).toLocaleString('en-US')+' km²'; }
+
+  function renderPanelCountry(){
+    const totalWards = MUNIS.reduce((s,m)=>s+(m.wards||0),0);
+    panel.innerHTML = `
+      <div class="empty-state">
+        <span class="panel-kicker">Nepal — Overview</span>
+        <h2>Where to start</h2>
+        <p>This atlas mirrors Nepal's three-tier federal structure. Click into a province, then a district, then a local level — every hover tells you exactly what you're looking at.</p>
+        <ul>
+          <li><b>Provinces (7)</b> — colored regions on the map right now.</li>
+          <li><b>Districts (77)</b> — appear once you click a province.</li>
+          <li><b>Local levels (753)</b> — metropolitan/sub-metropolitan cities, municipalities and rural municipalities; appear once you click a district.</li>
+          <li><b>Wards (${fmtNum(totalWards)} total)</b> — listed by number once you click a local level. Nepal's wards don't have distinct public boundaries or names beyond their number, so that's exactly how they're shown here.</li>
+        </ul>
+        <div class="note-box">Built for political groundwork: use the province and district notes for ethnic composition, language and local political dynamics — then verify specific figures against the Election Commission and National Statistics Office before you rely on them publicly.</div>
+      </div>`;
+  }
+
+  function renderPanelProvince(p){
+    const districts = DISTRICTS.filter(d=>d.province_id===p.id).sort((a,b)=>a.name.localeCompare(b.name));
+    panel.innerHTML = `
+      <button class="back-link" data-back="country">← Nepal</button>
+      <span class="panel-kicker">Province</span>
+      <h2>${p.official_name||p.name}</h2>
+      <div class="np">${p.former_name||''}</div>
+      <div class="kv-grid">
+        <div class="kv"><span>Capital</span><b>${p.capital||'—'}</b></div>
+        <div class="kv"><span>Districts</span><b>${districts.length}</b></div>
+        <div class="kv"><span>Area</span><b class="tnum">${fmtArea(p.area_km2)}</b></div>
+        <div class="kv"><span>Population (2021)</span><b class="tnum">${fmtNum(p.population_2021)}</b></div>
+      </div>
+      ${p.ethnic_groups ? `
+        <div class="section-label">Major ethnic / caste groups</div>
+        <div class="chips">${p.ethnic_groups.map(g=>`<span class="chip">${g}</span>`).join('')}</div>` : ''}
+      ${p.languages ? `
+        <div class="section-label">Languages</div>
+        <div class="chips">${p.languages.map(g=>`<span class="chip">${g}</span>`).join('')}</div>` : ''}
+      ${p.culture_note ? `
+        <div class="section-label">Political &amp; cultural context</div>
+        <p class="culture-note">${p.culture_note}</p>` : ''}
+      <div class="section-label">Districts in this province</div>
+      <div class="child-list">
+        ${districts.map(d=>`<button data-goto-district="${d.id}"><span>${d.name}</span><span class="muted">HQ ${d.hq||'—'}</span></button>`).join('')}
+      </div>
+    `;
+    panel.querySelector('[data-back]').addEventListener('click', goCountry);
+    panel.querySelectorAll('[data-goto-district]').forEach(btn=>{
+      btn.addEventListener('click', ()=>goDistrict(btn.dataset.gotoDistrict));
+    });
+  }
+
+  function renderPanelDistrict(d){
+    const prov = PROVINCE_BY_ID[d.province_id];
+    const munis = MUNIS.filter(m=>m.district_id===d.id).sort((a,b)=>a.name.localeCompare(b.name));
+    const hasData = d.ethnic_groups || d.culture_note;
+    panel.innerHTML = `
+      <button class="back-link" data-back="province">← ${prov.official_name||prov.name}</button>
+      <span class="panel-kicker">District · ${prov.official_name||prov.name}</span>
+      <h2>${d.name}</h2>
+      <div class="np">Headquarters: ${d.hq||'—'}</div>
+      <div class="kv-grid">
+        <div class="kv"><span>Local levels</span><b>${munis.length}</b></div>
+        <div class="kv"><span>Wards</span><b>${munis.reduce((s,m)=>s+(m.wards||0),0)}</b></div>
+        <div class="kv"><span>Area</span><b class="tnum">${fmtArea(d.area_km2)}</b></div>
+        <div class="kv"><span>Population (2021)</span><b class="tnum">${fmtNum(d.population_2021)}</b></div>
+      </div>
+      ${d.ethnic_groups ? `
+        <div class="section-label">Major ethnic / caste groups</div>
+        <div class="chips">${d.ethnic_groups.map(g=>`<span class="chip">${g}</span>`).join('')}</div>` : ''}
+      ${d.languages ? `
+        <div class="section-label">Languages</div>
+        <div class="chips">${d.languages.map(g=>`<span class="chip">${g}</span>`).join('')}</div>` : ''}
+      ${d.culture_note ? `<div class="section-label">Political &amp; cultural context</div><p class="culture-note">${d.culture_note}</p>` : ''}
+      ${!hasData ? `<div class="note-box">Detailed ethnic/cultural notes for this district are still being compiled — the area and headquarters shown are the reliable part for now.</div>` : ''}
+      <div class="section-label">Local levels in this district</div>
+      <div class="child-list">
+        ${munis.map(m=>`<button data-goto-muni="${m.id}"><span>${m.name}</span><span class="muted">${m.wards||'?'} wards</span></button>`).join('')}
+      </div>
+    `;
+    panel.querySelector('[data-back]').addEventListener('click', ()=>goProvince(d.province_id));
+    panel.querySelectorAll('[data-goto-muni]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const m = MUNI_BY_ID[btn.dataset.gotoMuni];
+        selectMunicipality(m);
+      });
+    });
+  }
+
+  function renderPanelMunicipality(m){
+    const d = DISTRICT_BY_ID[m.district_id];
+    const prov = PROVINCE_BY_ID[m.province_id];
+    const wardChips = Array.from({length:m.wards||0}, (_,i)=>`<span class="ward-chip">Ward ${i+1}</span>`).join('');
+    panel.innerHTML = `
+      <button class="back-link" data-back="district">← ${d.name} District</button>
+      <span class="panel-kicker">${TYPE_LABEL[m.type]||m.type} · ${d.name}, ${prov.official_name||prov.name}</span>
+      <h2>${m.name}</h2>
+      <div class="np">${m.name_np||''}</div>
+      <div class="kv-grid">
+        <div class="kv"><span>Type</span><b>${TYPE_LABEL[m.type]||m.type}</b></div>
+        <div class="kv"><span>Wards</span><b>${m.wards||'—'}</b></div>
+      </div>
+      <div class="section-label">Wards</div>
+      <div class="ward-list">${wardChips || '<span class="muted">Ward count not available</span>'}</div>
+      <div class="note-box">Nepal doesn't publish ward-level boundary maps or ward-by-ward ethnic/demographic data anywhere openly — wards here are listed by number only, deliberately not shown as invented shapes or stats. The district-level ethnic and cultural context below is the most granular reliable reference available.</div>
+      ${d.ethnic_groups ? `
+        <div class="section-label">${d.name} District — ethnic / caste groups</div>
+        <div class="chips">${d.ethnic_groups.map(g=>`<span class="chip">${g}</span>`).join('')}</div>` : ''}
+      ${d.culture_note ? `<div class="section-label">${d.name} District — political &amp; cultural context</div><p class="culture-note">${d.culture_note}</p>` : ''}
+    `;
+    panel.querySelector('[data-back]').addEventListener('click', ()=>goDistrict(m.district_id));
+  }
+
+  // ---------- pan & zoom ----------
+  let isPointerDown=false, wasDragged=false, startPt=null, startVB=null;
+  const DRAG_THRESHOLD = 6;
+
+  // NOTE: deliberately do NOT use setPointerCapture here — capturing the pointer on
+  // the container retargets the mouseup/click that follows onto the container itself
+  // (confirmed in Chrome), which silently breaks click-to-select on every path beneath it.
+  // Tracking the drag via window-level listeners instead leaves normal click dispatch alone.
+  container.addEventListener('pointerdown', (ev)=>{
+    if(ev.button !== undefined && ev.button !== 0) return;
+    isPointerDown = true; wasDragged=false;
+    startPt = {x:ev.clientX, y:ev.clientY};
+    startVB = {...currentVB};
+  });
+  window.addEventListener('pointermove', (ev)=>{
+    if(!isPointerDown) return;
+    const dx = ev.clientX-startPt.x, dy = ev.clientY-startPt.y;
+    if(Math.hypot(dx,dy) > DRAG_THRESHOLD){
+      wasDragged = true;
+      container.classList.add('panning');
+      const rect = container.getBoundingClientRect();
+      const scaleX = startVB.w/rect.width, scaleY = startVB.h/rect.height;
+      setViewBox({ x:startVB.x-dx*scaleX, y:startVB.y-dy*scaleY, w:startVB.w, h:startVB.h });
+    }
+  });
+  window.addEventListener('pointerup', ()=>{ isPointerDown=false; container.classList.remove('panning'); });
+  window.addEventListener('pointercancel', ()=>{ isPointerDown=false; container.classList.remove('panning'); });
+
+  function zoomAt(clientX, clientY, factor){
+    const rect = container.getBoundingClientRect();
+    const mx = clientX-rect.left, my = clientY-rect.top;
+    const svgX = currentVB.x + (mx/rect.width)*currentVB.w;
+    const svgY = currentVB.y + (my/rect.height)*currentVB.h;
+    let nw = currentVB.w*factor, nh = currentVB.h*factor;
+    const maxW = (COUNTRY_BBOX[2]-COUNTRY_BBOX[0])*1.3;
+    const minW = maxW*0.006;
+    nw = Math.max(minW, Math.min(maxW, nw));
+    nh = Math.max(minW*currentVB.h/currentVB.w || minW, Math.min(maxW, nh));
+    const nx = svgX - (mx/rect.width)*nw;
+    const ny = svgY - (my/rect.height)*nh;
+    setViewBox({x:nx,y:ny,w:nw,h:nh});
+  }
+  container.addEventListener('wheel', (ev)=>{
+    ev.preventDefault();
+    zoomAt(ev.clientX, ev.clientY, ev.deltaY<0 ? 0.88 : 1/0.88);
+  }, {passive:false});
+
+  document.getElementById('zoom-in').addEventListener('click', ()=>{
+    const r = container.getBoundingClientRect();
+    zoomAt(r.left+r.width/2, r.top+r.height/2, 0.8);
+  });
+  document.getElementById('zoom-out').addEventListener('click', ()=>{
+    const r = container.getBoundingClientRect();
+    zoomAt(r.left+r.width/2, r.top+r.height/2, 1/0.8);
+  });
+  document.getElementById('zoom-reset').addEventListener('click', ()=>{
+    if(state.level==='country') tweenTo(padBBox(COUNTRY_BBOX,0.045));
+    else if(state.level==='province') tweenTo(padBBox(PROVINCE_BY_ID[state.provinceId].bbox,0.10));
+    else tweenTo(padBBox(DISTRICT_BY_ID[state.districtId].bbox,0.14));
+  });
+
+  // simple pinch zoom for touch
+  let pinchStartDist = null, pinchStartVB=null;
+  container.addEventListener('touchstart', (ev)=>{
+    if(ev.touches.length===2){
+      pinchStartDist = Math.hypot(ev.touches[0].clientX-ev.touches[1].clientX, ev.touches[0].clientY-ev.touches[1].clientY);
+      pinchStartVB = {...currentVB};
+    }
+  }, {passive:true});
+  container.addEventListener('touchmove', (ev)=>{
+    if(ev.touches.length===2 && pinchStartDist){
+      const dist = Math.hypot(ev.touches[0].clientX-ev.touches[1].clientX, ev.touches[0].clientY-ev.touches[1].clientY);
+      const factor = pinchStartDist/dist;
+      const cx = (ev.touches[0].clientX+ev.touches[1].clientX)/2;
+      const cy = (ev.touches[0].clientY+ev.touches[1].clientY)/2;
+      currentVB = {...pinchStartVB};
+      zoomAt(cx, cy, factor);
+    }
+  }, {passive:true});
+  container.addEventListener('touchend', ()=>{ pinchStartDist=null; });
+
+  // ---------- search ----------
+  const searchIndex = [];
+  const labelMap = new Map();
+  PROVINCES.forEach(p=>{
+    const label = `${p.official_name||p.name} — Province`;
+    searchIndex.push(label); labelMap.set(label, {level:'province', id:p.id});
+  });
+  DISTRICTS.forEach(d=>{
+    const prov = PROVINCE_BY_ID[d.province_id];
+    const label = `${d.name} District — ${prov.official_name||prov.name}`;
+    searchIndex.push(label); labelMap.set(label, {level:'district', id:d.id});
+  });
+  MUNIS.forEach(m=>{
+    const d = DISTRICT_BY_ID[m.district_id];
+    const label = `${m.name} (${TYPE_LABEL[m.type]||m.type}) — ${d.name}`;
+    searchIndex.push(label); labelMap.set(label, {level:'municipality', id:m.id});
+  });
+  const datalist = document.getElementById('search-list');
+  datalist.innerHTML = searchIndex.slice(0,3000).map(l=>`<option value="${l.replace(/"/g,'&quot;')}"></option>`).join('');
+
+  const searchInput = document.getElementById('search');
+  function bestFuzzyMatch(value){
+    const needle = value.trim().toLowerCase();
+    if(!needle) return null;
+    // prefer a label that starts with the typed text, else any label containing it,
+    // else fall back to matching against the bare place name (before the em dash).
+    let candidates = searchIndex.filter(l=>l.toLowerCase().startsWith(needle));
+    if(!candidates.length) candidates = searchIndex.filter(l=>l.toLowerCase().includes(needle));
+    if(!candidates.length) candidates = searchIndex.filter(l=>l.split('—')[0].trim().toLowerCase().startsWith(needle));
+    if(!candidates.length) return null;
+    candidates.sort((a,b)=>a.length-b.length);
+    return candidates[0];
+  }
+  function tryNavigate(value){
+    let hit = labelMap.get(value);
+    if(!hit){
+      const match = bestFuzzyMatch(value);
+      if(match) hit = labelMap.get(match);
+    }
+    if(!hit) return;
+    if(hit.level==='province') goProvince(hit.id);
+    else if(hit.level==='district') goDistrict(hit.id);
+    else if(hit.level==='municipality'){
+      const m = MUNI_BY_ID[hit.id];
+      goDistrict(m.district_id);
+      setTimeout(()=>selectMunicipality(m), 540);
+    }
+    searchInput.value='';
+    searchInput.blur();
+  }
+  searchInput.addEventListener('change', ()=>tryNavigate(searchInput.value));
+  searchInput.addEventListener('keydown', (ev)=>{
+    if(ev.key==='Enter') tryNavigate(searchInput.value);
+  });
+
+  // ---------- header stats ----------
+  document.getElementById('stats-row').innerHTML = `
+    <div class="stat"><b class="tnum">${PROVINCES.length}</b><span>Provinces</span></div>
+    <div class="stat"><b class="tnum">${DISTRICTS.length}</b><span>Districts</span></div>
+    <div class="stat"><b class="tnum">${MUNIS.length}</b><span>Local levels</span></div>
+    <div class="stat"><b class="tnum">${fmtNum(MUNIS.reduce((s,m)=>s+(m.wards||0),0))}</b><span>Wards</span></div>
+  `;
+
+  // ---------- init ----------
+  render();
+  renderPanelCountry();
+})();
+</script>

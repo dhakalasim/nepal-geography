@@ -1,0 +1,1206 @@
+{
+  "ACHHAM": {
+    "area_km2": 1680,
+    "culture_note": "Far-western hill district with a Chhetri majority and a large, historically marginalized Dalit population; high male out-migration to India for labor and associated social/health issues (including maternal health equity, the subject of past national advocacy campaigns) have been persistent local concerns.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Brahmin"
+    ],
+    "headquarters": "Mangalsen",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 228852
+  },
+  "ARGHAKHANCHI": {
+    "area_km2": 1193,
+    "culture_note": "Hill district with one of the highest Chhetri/Brahmin population shares in the country; historically a major source of Gurkha/British and Indian Army recruits, with correspondingly high remittance dependence and out-migration.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Magar",
+      "Dalit"
+    ],
+    "headquarters": "Sandhikharka",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 177086
+  },
+  "BAGLUNG": {
+    "area_km2": 1784,
+    "culture_note": "Hill district with a significant Magar population alongside Chhetri/Brahmin and Dalit communities; historically supplied many Gurkha/British and Indian Army recruits, and remittance income remains economically central.",
+    "ethnic_groups": [
+      "Magar",
+      "Chhetri/Brahmin",
+      "Dalit (Kami)"
+    ],
+    "headquarters": "Baglung",
+    "languages": [
+      "Nepali",
+      "Magar"
+    ],
+    "population_2021": 249211
+  },
+  "BAITADI": {
+    "area_km2": 1519,
+    "culture_note": "Far-western hill district with Chhetri, Brahmin and Dalit communities and a distinct local Baitadeli/Doteli dialect identity; heavy seasonal labor migration to India is economically central.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Dalit"
+    ],
+    "headquarters": "Baitadi",
+    "languages": [
+      "Nepali",
+      "Baitadeli/Doteli dialect"
+    ],
+    "population_2021": 242157
+  },
+  "BAJHANG": {
+    "area_km2": 3422,
+    "culture_note": "Far-western hill/mountain district with a Chhetri majority and significant Dalit population; remote northern areas near the Tibet border (Saipal Himal) add a further layer of inaccessibility. Chronic underdevelopment and out-migration are key local issues.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Brahmin"
+    ],
+    "headquarters": "Chainpur",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 189085
+  },
+  "BAJURA": {
+    "area_km2": 2188,
+    "culture_note": "One of the least-developed far-western districts, with Chhetri and Dalit communities forming the bulk of the population; poor infrastructure and food insecurity are recurring local concerns.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Brahmin"
+    ],
+    "headquarters": "Martadi",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 138523
+  },
+  "BANKE": {
+    "area_km2": 2337,
+    "culture_note": "Tarai district anchored by Nepalganj, a major India-border trade hub with a significant Muslim population alongside Tharu, Madhesi and hill-migrant communities. Communal relations between these groups have occasionally been a source of local political tension.",
+    "ethnic_groups": [
+      "Muslim",
+      "Tharu",
+      "Hill-migrant Chhetri/Brahmin",
+      "Madhesi communities"
+    ],
+    "headquarters": "Nepalganj",
+    "languages": [
+      "Nepali",
+      "Awadhi/Bhojpuri",
+      "Tharu"
+    ],
+    "population_2021": 603194
+  },
+  "BARA": {
+    "area_km2": 1190,
+    "culture_note": "Predominantly Madhesi Tarai district with Bhojpuri as a widely spoken first language; part of the core Madhesh movement region advocating greater provincial autonomy and recognition.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Tharu",
+      "Dalit (Madhesi)"
+    ],
+    "headquarters": "Kalaiya",
+    "languages": [
+      "Bhojpuri",
+      "Nepali"
+    ],
+    "population_2021": 763137
+  },
+  "BARDIYA": {
+    "area_km2": 2025,
+    "culture_note": "Historically Tharu indigenous territory and a center of the kamaiya (bonded agricultural labor) system before its abolition in 2000; Tharu land-rights and indigenous-identity politics remain significant alongside a large hill-migrant settler population.",
+    "ethnic_groups": [
+      "Tharu",
+      "Hill-migrant Chhetri/Brahmin",
+      "Muslim"
+    ],
+    "headquarters": "Gulariya",
+    "languages": [
+      "Nepali",
+      "Tharu"
+    ],
+    "population_2021": 459900
+  },
+  "BHAKTAPUR": {
+    "area_km2": 119,
+    "culture_note": "Nepal's smallest and most Newar-concentrated district, centered on the UNESCO-listed historic city of Bhaktapur; Newar cultural/linguistic identity politics (heritage preservation, tourism management, traditions like the Bisket Jatra festival) are locally salient.",
+    "ethnic_groups": [
+      "Newar",
+      "Chhetri/Brahmin (migrant)",
+      "Tamang"
+    ],
+    "headquarters": "Bhaktapur",
+    "languages": [
+      "Nepal Bhasa (Newari)",
+      "Nepali"
+    ],
+    "population_2021": 432132
+  },
+  "BHOJPUR": {
+    "area_km2": 1507,
+    "culture_note": "Predominantly hill Kirat (Rai) territory with strong indigenous Kirat identity politics, part of the broader Kirat homeland where movements have sought greater federal recognition and autonomy. Rural, agrarian economy with high labor out-migration.",
+    "ethnic_groups": [
+      "Rai (Kirat)",
+      "Chhetri",
+      "Brahmin",
+      "Magar",
+      "Dalit"
+    ],
+    "headquarters": "Bhojpur",
+    "languages": [
+      "Nepali",
+      "Bantawa/other Rai languages"
+    ],
+    "population_2021": 157923
+  },
+  "CHITWAN": {
+    "area_km2": 2218,
+    "culture_note": "Originally Tharu indigenous territory, resettled from the 1950s-60s onward by hill migrants after malaria eradication opened the valley; Tharu land-rights and identity issues (including the historical kamaiya bonded-labor system) remain relevant alongside a large, diverse resettled population and Bharatpur's growing urban economy.",
+    "ethnic_groups": [
+      "Tharu",
+      "Hill-migrant Chhetri/Brahmin",
+      "Newar",
+      "Magar/Gurung",
+      "Tamang"
+    ],
+    "headquarters": "Bharatpur",
+    "languages": [
+      "Nepali",
+      "Tharu"
+    ],
+    "population_2021": 719859
+  },
+  "DADELDHURA": {
+    "area_km2": 1538,
+    "culture_note": "Far-western hill district, historically significant as a regional administrative center; Chhetri, Brahmin and Dalit communities predominate, with the local Doteli/Deuda cultural tradition (a folk song-and-dance form) as a marker of regional identity.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Dalit"
+    ],
+    "headquarters": "Dadeldhura",
+    "languages": [
+      "Nepali",
+      "Doteli dialect"
+    ],
+    "population_2021": 139602
+  },
+  "DAILEKH": {
+    "area_km2": 1502,
+    "culture_note": "Karnali-region hill district with Chhetri, Brahmin and a significant Dalit population; part of the historically underdeveloped Karnali region whose marginalization relative to Kathmandu and the Tarai has been a recurring theme in Nepali politics.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Brahmin",
+      "Magar"
+    ],
+    "headquarters": "Dailekh",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 252313
+  },
+  "DANG": {
+    "area_km2": 2955,
+    "culture_note": "Inner-Tarai valley district, historically Tharu territory with heavy Chhetri/Brahmin and Magar hill-migrant settlement; part of the broader mid-western region where the 1996-2006 Maoist insurgency had an early base, alongside neighboring Rolpa and Rukum.",
+    "ethnic_groups": [
+      "Tharu",
+      "Chhetri/Brahmin",
+      "Magar"
+    ],
+    "headquarters": "Ghorahi",
+    "languages": [
+      "Nepali",
+      "Tharu"
+    ],
+    "population_2021": 674993
+  },
+  "DARCHULA": {
+    "area_km2": 2322,
+    "culture_note": "Remote Himalayan border district touching both India (Uttarakhand) and the China/Tibet border; home to the Byansi/Rung, a small Himalayan trading community with a distinct culture, alongside Chhetri, Brahmin and Dalit populations. Border-trade and cross-border-access issues (including the Kalapani/Limpiyadhura territorial dispute with India) are locally and nationally salient.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Byansi/Rung",
+      "Dalit"
+    ],
+    "headquarters": "Darchula",
+    "languages": [
+      "Nepali",
+      "Byansi"
+    ],
+    "population_2021": 133310
+  },
+  "DHADING": {
+    "area_km2": 1926,
+    "culture_note": "Mixed hill district with a large Tamang population alongside Chhetri/Brahmin, Newar and Gurung communities; Tamang identity/autonomy politics (Tamsaling) have some local resonance, and the district saw heavy 2015 earthquake damage.",
+    "ethnic_groups": [
+      "Tamang",
+      "Chhetri/Brahmin",
+      "Newar",
+      "Gurung",
+      "Dalit"
+    ],
+    "headquarters": "Dhadingbesi",
+    "languages": [
+      "Nepali",
+      "Tamang"
+    ],
+    "population_2021": 325710
+  },
+  "DHANKUTA": {
+    "area_km2": 891,
+    "culture_note": "One of the more historically developed eastern hill districts, with a mixed Rai and Limbu population and a small but historically prominent Newar trading community in Dhankuta bazaar. No single dominant identity movement defines local politics.",
+    "ethnic_groups": [
+      "Rai",
+      "Limbu",
+      "Chhetri/Brahmin",
+      "Newar"
+    ],
+    "headquarters": "Dhankuta",
+    "languages": [
+      "Nepali",
+      "Rai/Limbu languages"
+    ],
+    "population_2021": 150599
+  },
+  "DHANUSA": {
+    "area_km2": 1180,
+    "culture_note": "Home to Janakpur, the religious and cultural capital of the Maithili-speaking Mithila region (Janaki Mandir, Vivaha Panchami festival); Maithili language and Mithila cultural identity are politically significant, and the district has been a center of Madhesh movement organizing.",
+    "ethnic_groups": [
+      "Maithil Brahmin/Kayastha",
+      "Yadav",
+      "Dalit (Madhesi)",
+      "Muslim"
+    ],
+    "headquarters": "Janakpur",
+    "languages": [
+      "Maithili",
+      "Nepali"
+    ],
+    "population_2021": 867747
+  },
+  "DOLAKHA": {
+    "area_km2": 2191,
+    "culture_note": "Hill/high-mountain district with a mixed Newar (historic Tibet-trade merchant community), Tamang, Sherpa and Thami population; the Thami are a small indigenous group with a specific homeland here. The district suffered major 2015 earthquake damage around Charikot.",
+    "ethnic_groups": [
+      "Newar",
+      "Tamang",
+      "Sherpa",
+      "Thami",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Charikot",
+    "languages": [
+      "Nepali",
+      "Tamang",
+      "Thami"
+    ],
+    "population_2021": 172767
+  },
+  "DOLPA": {
+    "area_km2": 7889,
+    "culture_note": "Nepal's largest district by area but very sparsely populated; upper Dolpa (Shey Phoksundo, Dho Tarap) has Tibetan-Buddhist communities with strong cultural ties to Tibet, while lower areas have Chhetri/Thakuri populations. Extreme remoteness and lack of road access are defining local political-economic issues.",
+    "ethnic_groups": [
+      "Chhetri/Thakuri",
+      "Tibetan-Buddhist communities (upper Dolpa)"
+    ],
+    "headquarters": "Dunai",
+    "languages": [
+      "Nepali",
+      "Tibetan dialects"
+    ],
+    "population_2021": 42774
+  },
+  "DOTI": {
+    "area_km2": 2025,
+    "culture_note": "Historic seat of the medieval Doti/Baise kingdom and cultural hub of the far-western Doteli-speaking region; Chhetri, Brahmin and Dalit communities predominate, with Doteli language and Deuda folk culture as significant regional identity markers.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Dalit"
+    ],
+    "headquarters": "Dipayal Silgadhi",
+    "languages": [
+      "Nepali",
+      "Doteli dialect"
+    ],
+    "population_2021": 204831
+  },
+  "EASTERN RUKUM": {
+    "area_km2": 1161,
+    "culture_note": "Part of the historic 'Magarat' Magar homeland and, together with Rolpa and Western Rukum, one of the core base areas of the 1996-2006 Maoist insurgency. Kham Magar language and indigenous identity politics remain locally significant.",
+    "ethnic_groups": [
+      "Magar (Kham Magar)",
+      "Chhetri",
+      "Dalit"
+    ],
+    "headquarters": "Rukumkot",
+    "languages": [
+      "Nepali",
+      "Kham Magar"
+    ],
+    "population_2021": 56786
+  },
+  "GORKHA": {
+    "area_km2": 3610,
+    "culture_note": "Historic seat of the Shah dynasty and the launching point of the 18th-century unification of Nepal, giving it strong symbolic importance in national politics. Ethnically Gurung and Ghale in the hills with a long Gurkha-soldiering tradition; also the epicenter of the 2015 earthquake.",
+    "ethnic_groups": [
+      "Gurung",
+      "Magar",
+      "Chhetri/Brahmin",
+      "Ghale/Tamang"
+    ],
+    "headquarters": "Gorkha",
+    "languages": [
+      "Nepali",
+      "Gurung"
+    ],
+    "population_2021": 251027
+  },
+  "GULMI": {
+    "area_km2": 1149,
+    "culture_note": "Hill district with a Chhetri/Brahmin majority alongside Magar and Dalit communities; very high rates of foreign labor migration (Gulf countries, Malaysia) and a strong local tradition of British/Indian Army service.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Magar",
+      "Dalit"
+    ],
+    "headquarters": "Tamghas",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 246494
+  },
+  "HUMLA": {
+    "area_km2": 5655,
+    "culture_note": "One of Nepal's most remote and least-developed districts, historically reliant on trade with Tibet; Chhetri/Thakuri populations dominate the south and Tibetan-Buddhist communities the north. Food insecurity, seasonal migration and the broader 'Karnali marginalization' narrative are central to local politics.",
+    "ethnic_groups": [
+      "Chhetri/Thakuri",
+      "Tibetan-Buddhist (Humli/Limi)"
+    ],
+    "headquarters": "Simikot",
+    "languages": [
+      "Nepali",
+      "Tibetan dialects"
+    ],
+    "population_2021": 55394
+  },
+  "ILAM": {
+    "area_km2": 1703,
+    "culture_note": "Nepal's premier tea-growing district and part of the historical Limbuwan region; Kirat (Limbu) indigenous identity and Limbuwan autonomy politics have some presence here. Economy is tied to tea, cardamom, and cross-border trade with India.",
+    "ethnic_groups": [
+      "Limbu (Kirat)",
+      "Rai",
+      "Chhetri/Brahmin",
+      "Tamang"
+    ],
+    "headquarters": "Ilam",
+    "languages": [
+      "Nepali",
+      "Limbu"
+    ],
+    "population_2021": 279534
+  },
+  "JAJARKOT": {
+    "area_km2": 2230,
+    "culture_note": "Karnali-region hill district with Chhetri, Dalit, Thakuri and Magar communities; chronic underdevelopment and past Maoist insurgency activity form the relevant political background, alongside recent road and hydropower infrastructure development.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Thakuri",
+      "Magar"
+    ],
+    "headquarters": "Khalanga",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 189360
+  },
+  "JHAPA": {
+    "area_km2": 1606,
+    "culture_note": "Nepal's easternmost Tarai district, settled heavily by hill-origin migrants alongside indigenous Rajbanshi, Dhimal and Santhal communities. Unlike core Madhesh districts further west, Jhapa's electoral politics have historically leaned toward hill-migrant-dominated national parties rather than Madhesh-based parties.",
+    "ethnic_groups": [
+      "Hill-migrant Chhetri/Brahmin",
+      "Rajbanshi",
+      "Dhimal",
+      "Santhal (Satar)",
+      "Rai/Limbu"
+    ],
+    "headquarters": "Chandragadhi (Bhadrapur)",
+    "languages": [
+      "Nepali",
+      "Rajbanshi",
+      "Bengali (border pockets)"
+    ],
+    "population_2021": 998054
+  },
+  "JUMLA": {
+    "area_km2": 2531,
+    "culture_note": "Historic seat of the medieval Khasa/Malla kingdom that once ruled much of far-western Nepal and Tibet-facing trade routes. Today a Chhetri/Thakuri-majority district emblematic of the 'Karnali marginalization' narrative: seasonal food insecurity, poor road access, and underinvestment relative to Kathmandu recur as local political issues.",
+    "ethnic_groups": [
+      "Chhetri/Thakuri",
+      "Brahmin",
+      "Dalit"
+    ],
+    "headquarters": "Jumla",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 118349
+  },
+  "KAILALI": {
+    "area_km2": 3235,
+    "culture_note": "Tarai district anchored by Dhangadhi (Sudurpashchim Province's capital); historically Tharu indigenous territory subject to large-scale hill-migrant resettlement after malaria eradication, with the legacy of the kamaiya bonded-labor system still relevant to Tharu land-rights advocacy.",
+    "ethnic_groups": [
+      "Tharu",
+      "Hill-migrant Chhetri/Brahmin",
+      "Muslim"
+    ],
+    "headquarters": "Dhangadhi",
+    "languages": [
+      "Nepali",
+      "Tharu",
+      "Doteli/Awadhi"
+    ],
+    "population_2021": 904666
+  },
+  "KALIKOT": {
+    "area_km2": 1741,
+    "culture_note": "One of Nepal's poorest and least-developed districts by most human-development indicators, with a Chhetri majority and a significant Dalit population; out-migration and food security are major local concerns.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Thakuri"
+    ],
+    "headquarters": "Manma",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 145292
+  },
+  "KANCHANPUR": {
+    "area_km2": 1610,
+    "culture_note": "Nepal's far-western-most Tarai district, historically Tharu territory (including the distinct Rana Tharu subgroup) with substantial hill-migrant settlement; Mahendranagar is a significant India-border trade point, and Tharu indigenous-identity and land-rights issues remain locally relevant.",
+    "ethnic_groups": [
+      "Tharu (incl. Rana Tharu)",
+      "Hill-migrant Chhetri/Brahmin"
+    ],
+    "headquarters": "Mahendranagar (Bheemdatta)",
+    "languages": [
+      "Nepali",
+      "Tharu"
+    ],
+    "population_2021": 513757
+  },
+  "KAPILVASTU": {
+    "area_km2": 1738,
+    "culture_note": "Tarai border district near Lumbini (traditionally associated with the Buddha's birthplace region); Tharu and Muslim communities are prominent alongside Yadav and other Madhesi groups, and religious-heritage-site development intersects with local political priorities.",
+    "ethnic_groups": [
+      "Tharu",
+      "Muslim",
+      "Yadav",
+      "Hill-migrant communities"
+    ],
+    "headquarters": "Taulihawa",
+    "languages": [
+      "Nepali",
+      "Awadhi/Bhojpuri",
+      "Tharu"
+    ],
+    "population_2021": 682961
+  },
+  "KASKI": {
+    "area_km2": 2017,
+    "culture_note": "Home to Pokhara, Nepal's premier tourism city and second-largest urban area; historically Gurung (with a strong Gurkha/British-Indian Army recruitment legacy) alongside Chhetri/Brahmin, Newar, and a large internal-migrant population drawn by tourism and services.",
+    "ethnic_groups": [
+      "Gurung",
+      "Chhetri/Brahmin",
+      "Newar",
+      "Diverse migrants"
+    ],
+    "headquarters": "Pokhara",
+    "languages": [
+      "Nepali",
+      "Gurung"
+    ],
+    "population_2021": 600051
+  },
+  "KATHMANDU": {
+    "area_km2": 395,
+    "culture_note": "Nepal's capital and by far most populous district; indigenous Newar urban culture underlies decades of massive in-migration from across the country. As the seat of national government and media, it is the center of national politics, with Newar cultural/linguistic-rights advocacy as one strand among many competing local interests.",
+    "ethnic_groups": [
+      "Newar",
+      "Chhetri/Brahmin (migrant)",
+      "Diverse migrants from every region of Nepal"
+    ],
+    "headquarters": "Kathmandu",
+    "languages": [
+      "Nepal Bhasa (Newari)",
+      "Nepali"
+    ],
+    "population_2021": 2041587
+  },
+  "KAVREPALANCHOWK": {
+    "area_km2": 1396,
+    "culture_note": "Kathmandu Valley-adjacent hill district with a large Newar and Tamang population alongside Chhetri/Brahmin; agriculture and proximity to the capital (commuting, urbanization pressure) shape local politics and economy.",
+    "ethnic_groups": [
+      "Newar",
+      "Tamang",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Dhulikhel",
+    "languages": [
+      "Nepali",
+      "Tamang",
+      "Nepal Bhasa"
+    ],
+    "population_2021": 364039
+  },
+  "KHOTANG": {
+    "area_km2": 1591,
+    "culture_note": "Rugged Kirat Rai homeland with high out-migration to foreign labor markets and to the Tarai/Kathmandu; shares in the broader eastern-hills Kirat indigenous identity politics.",
+    "ethnic_groups": [
+      "Rai (Kirat)",
+      "Chhetri/Brahmin",
+      "Magar",
+      "Tamang",
+      "Dalit"
+    ],
+    "headquarters": "Diktel",
+    "languages": [
+      "Nepali",
+      "Bantawa/other Rai languages"
+    ],
+    "population_2021": 175298
+  },
+  "LALITPUR": {
+    "area_km2": 385,
+    "culture_note": "Historic Newar city-state (Patan) with strong Newar cultural and linguistic identity politics, alongside Tamang populations in its southern hill areas; rapid urbanization and integration into the Kathmandu metro area are key local issues.",
+    "ethnic_groups": [
+      "Newar",
+      "Tamang",
+      "Chhetri/Brahmin (migrant)"
+    ],
+    "headquarters": "Lalitpur",
+    "languages": [
+      "Nepal Bhasa (Newari)",
+      "Nepali"
+    ],
+    "population_2021": 551667
+  },
+  "LAMJUNG": {
+    "area_km2": 1692,
+    "culture_note": "Gurung-majority hill district with a long Gurkha recruitment tradition and correspondingly high foreign-remittance dependence; Chhetri/Brahmin and Magar communities are also present.",
+    "ethnic_groups": [
+      "Gurung",
+      "Chhetri/Brahmin",
+      "Magar"
+    ],
+    "headquarters": "Besisahar",
+    "languages": [
+      "Nepali",
+      "Gurung"
+    ],
+    "population_2021": 155852
+  },
+  "MAHOTTARI": {
+    "area_km2": 1002,
+    "culture_note": "Maithili-speaking Tarai district with a Yadav and Muslim plurality; part of the core Madhesh movement region.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Madhesi Brahmin",
+      "Dalit"
+    ],
+    "headquarters": "Jaleshwar",
+    "languages": [
+      "Maithili",
+      "Nepali"
+    ],
+    "population_2021": 706994
+  },
+  "MAKWANPUR": {
+    "area_km2": 2426,
+    "culture_note": "Hill/inner-Tarai district including Hetauda; home to the Chepang, one of Nepal's most marginalized indigenous (Adivasi Janajati) communities, alongside a large Tamang population. Chepang welfare and indigenous-rights issues are locally significant.",
+    "ethnic_groups": [
+      "Tamang",
+      "Chepang",
+      "Chhetri/Brahmin",
+      "Newar"
+    ],
+    "headquarters": "Hetauda",
+    "languages": [
+      "Nepali",
+      "Tamang",
+      "Chepang"
+    ],
+    "population_2021": 466073
+  },
+  "MANANG": {
+    "area_km2": 2246,
+    "culture_note": "Sparsely populated high-Himalayan district behind the Annapurna range, historically home to a small, distinctive Buddhist Manangi trading community with longstanding cross-border trade privileges. Tourism (Annapurna Circuit) is now the dominant economic activity; it is Nepal's least populous district.",
+    "ethnic_groups": [
+      "Manangi (Gurung-related Buddhist trading community)"
+    ],
+    "headquarters": "Chame",
+    "languages": [
+      "Nepali",
+      "Manange (Tibeto-Burman)"
+    ],
+    "population_2021": 5658
+  },
+  "MORANG": {
+    "area_km2": 1855,
+    "culture_note": "Home to Biratnagar, Nepal's second-largest city and historic jute-mill/industrial hub whose early-20th-century labor movement fed directly into national party politics (both Nepali Congress and communist organizing trace early roots here). Population mixes hill migrants, Madhesi communities, and indigenous Rajbanshi and Santhal groups.",
+    "ethnic_groups": [
+      "Hill-migrant Chhetri/Brahmin",
+      "Rajbanshi",
+      "Madhesi communities (Yadav, Muslim)",
+      "Santhal",
+      "Newar"
+    ],
+    "headquarters": "Biratnagar",
+    "languages": [
+      "Nepali",
+      "Maithili/Bhojpuri",
+      "Rajbanshi"
+    ],
+    "population_2021": 1148156
+  },
+  "MUGU": {
+    "area_km2": 3535,
+    "culture_note": "Among the most remote and least-developed districts in Nepal (Rara Lake is here); Chhetri and Dalit populations dominate the south, with some Tibetan-influenced communities to the north. Chronic underdevelopment defines local politics.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Dalit",
+      "Tibetan-influenced communities (Karmarong)"
+    ],
+    "headquarters": "Gamgadhi",
+    "languages": [
+      "Nepali",
+      "Tibetan dialects"
+    ],
+    "population_2021": 64549
+  },
+  "MUSTANG": {
+    "area_km2": 3573,
+    "culture_note": "Trans-Himalayan district split between lower Thakali (an entrepreneurial Buddhist/Hindu trading community) and upper Mustang's Loba people, culturally tied to Tibet (the former Kingdom of Lo/Lo Manthang). Tourism and preservation of Tibetan Buddhist heritage are politically salient local issues.",
+    "ethnic_groups": [
+      "Thakali",
+      "Loba (upper Mustang)"
+    ],
+    "headquarters": "Jomsom",
+    "languages": [
+      "Nepali",
+      "Thakali",
+      "Tibetan dialects"
+    ],
+    "population_2021": 14452
+  },
+  "MYAGDI": {
+    "area_km2": 2297,
+    "culture_note": "Hill district with a Magar plurality alongside Chhetri/Brahmin and some Thakali population near its northern border with Mustang; agrarian economy with notable foreign labor migration.",
+    "ethnic_groups": [
+      "Magar",
+      "Chhetri/Brahmin",
+      "Thakali"
+    ],
+    "headquarters": "Beni",
+    "languages": [
+      "Nepali",
+      "Magar"
+    ],
+    "population_2021": 107033
+  },
+  "NAWALPUR": {
+    "area_km2": 1331,
+    "culture_note": "Inner-Tarai/hill district created from the 2017 administrative split of the former Nawalparasi district (eastern portion, placed in Gandaki Province); per 2021 census data the population is a Magar-Bahun-Tharu mix, distinct from the more Madhesi-influenced western portion (Parasi).",
+    "ethnic_groups": [
+      "Magar",
+      "Bahun (Brahmin)",
+      "Tharu",
+      "Chhetri"
+    ],
+    "headquarters": "Kawasoti",
+    "languages": [
+      "Nepali",
+      "Magar",
+      "Tharu"
+    ],
+    "population_2021": 378079
+  },
+  "NUWAKOT": {
+    "area_km2": 1121,
+    "culture_note": "Tamang-majority hill district (part of the historic Tamsaling region); Tamang indigenous identity and autonomy demands have some political salience alongside Chhetri/Brahmin and Newar populations.",
+    "ethnic_groups": [
+      "Tamang",
+      "Chhetri/Brahmin",
+      "Newar"
+    ],
+    "headquarters": "Bidur",
+    "languages": [
+      "Nepali",
+      "Tamang"
+    ],
+    "population_2021": 263391
+  },
+  "OKHALDHUNGA": {
+    "area_km2": 1074,
+    "culture_note": "Rugged central-eastern hill district with a Kirat Rai and Chhetri/Brahmin population and high labor out-migration; limited road access has historically been a salient local political issue.",
+    "ethnic_groups": [
+      "Rai",
+      "Chhetri/Brahmin",
+      "Magar",
+      "Newar",
+      "Tamang"
+    ],
+    "headquarters": "Okhaldhunga",
+    "languages": [
+      "Nepali",
+      "Rai languages"
+    ],
+    "population_2021": 139552
+  },
+  "PALPA": {
+    "area_km2": 1373,
+    "culture_note": "Hill district centered on the historic Newar trading town of Tansen (former Palpa Sen kingdom capital); Magar, Chhetri/Brahmin and Gurung populations are also significant.",
+    "ethnic_groups": [
+      "Magar",
+      "Chhetri/Brahmin",
+      "Newar",
+      "Gurung"
+    ],
+    "headquarters": "Tansen",
+    "languages": [
+      "Nepali",
+      "Magar"
+    ],
+    "population_2021": 245027
+  },
+  "PANCHTHAR": {
+    "area_km2": 1241,
+    "culture_note": "Part of the historic Limbuwan region with a significant Limbu (Kirat) population; Limbuwan autonomy and identity politics have periodic salience alongside conventional party politics.",
+    "ethnic_groups": [
+      "Limbu (Kirat)",
+      "Rai",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Phidim",
+    "languages": [
+      "Nepali",
+      "Limbu"
+    ],
+    "population_2021": 172400
+  },
+  "PARASI": {
+    "area_km2": 635,
+    "culture_note": "Tarai/inner-Tarai district created from the 2017 split of the former Nawalparasi district (western portion, placed in Lumbini Province); Tharu, Bahun and Chamar (Dalit) communities are prominent, with Bhojpuri as the most widely spoken first language per 2021 census data.",
+    "ethnic_groups": [
+      "Tharu",
+      "Bahun (Brahmin)",
+      "Chamar (Dalit)",
+      "Muslim"
+    ],
+    "headquarters": "Ramgram",
+    "languages": [
+      "Bhojpuri",
+      "Nepali",
+      "Tharu"
+    ],
+    "population_2021": 386868
+  },
+  "PARBAT": {
+    "area_km2": 494,
+    "culture_note": "Small hill district with a Chhetri/Brahmin majority alongside Magar and Dalit communities; agrarian, with significant foreign labor out-migration.",
+    "ethnic_groups": [
+      "Chhetri/Brahmin",
+      "Magar",
+      "Dalit"
+    ],
+    "headquarters": "Kusma",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 130887
+  },
+  "PARSA": {
+    "area_km2": 1353,
+    "culture_note": "Tarai border district anchored by Birgunj, Nepal's largest inland customs/trade point with India; Madhesi communities form the majority, and the district has been a significant site of Madhesh movement mobilization around federal restructuring, citizenship, and representation issues.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Madhesi Brahmin/Kayastha",
+      "Tharu",
+      "Dalit (Madhesi)"
+    ],
+    "headquarters": "Birgunj",
+    "languages": [
+      "Bhojpuri",
+      "Nepali",
+      "Urdu (Muslim community)"
+    ],
+    "population_2021": 654471
+  },
+  "PYUTHAN": {
+    "area_km2": 1309,
+    "culture_note": "Hill district with Chhetri/Brahmin, Magar and Dalit communities; adjacent to Rolpa, it also saw significant Maoist insurgency organizing during the 1996-2006 civil war.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Brahmin",
+      "Magar",
+      "Dalit"
+    ],
+    "headquarters": "Pyuthan",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 232019
+  },
+  "RAMECHHAP": {
+    "area_km2": 1546,
+    "culture_note": "Hill district that is part of the homeland of the Sunuwar, a smaller indigenous group centered here and in neighboring Okhaldhunga, alongside Newar, Tamang and Chhetri/Brahmin populations. High labor out-migration is a defining feature.",
+    "ethnic_groups": [
+      "Newar",
+      "Sunuwar",
+      "Tamang",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Manthali",
+    "languages": [
+      "Nepali",
+      "Sunuwar",
+      "Tamang"
+    ],
+    "population_2021": 170302
+  },
+  "RASUWA": {
+    "area_km2": 1544,
+    "culture_note": "Nepal's least populous non-high-mountain district, with a Tamang-Buddhist majority in the Langtang/Gatlang area. The 2015 earthquake and the associated Langtang village avalanche devastated the district, and post-disaster reconstruction and tourism recovery remain live local issues.",
+    "ethnic_groups": [
+      "Tamang",
+      "Gurung/Ghale"
+    ],
+    "headquarters": "Dhunche",
+    "languages": [
+      "Nepali",
+      "Tamang"
+    ],
+    "population_2021": 46689
+  },
+  "RAUTAHAT": {
+    "area_km2": 1126,
+    "culture_note": "Core Madhesh Tarai district with a large Yadav and Muslim population; has been an important base for Madhesh-based parties and the broader Madhesh movement's demands around citizenship and provincial boundaries.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Dalit (Madhesi)",
+      "Madhesi Brahmin"
+    ],
+    "headquarters": "Gaur",
+    "languages": [
+      "Bhojpuri",
+      "Nepali"
+    ],
+    "population_2021": 813573
+  },
+  "ROLPA": {
+    "area_km2": 1879,
+    "culture_note": "The principal launching ground of the 1996-2006 Maoist ('People's War') insurgency, with a large Magar (Kham Magar) population and strong indigenous-identity politics. The Maoist/communist political tradition remains comparatively strong here relative to national averages.",
+    "ethnic_groups": [
+      "Magar (Kham Magar)",
+      "Chhetri",
+      "Dalit"
+    ],
+    "headquarters": "Liwang",
+    "languages": [
+      "Nepali",
+      "Kham Magar"
+    ],
+    "population_2021": 234793
+  },
+  "RUPANDEHI": {
+    "area_km2": 1360,
+    "culture_note": "Tarai district anchored by Bhairahawa/Siddharthanagar, a major India-border trade and transit point near Lumbini (UNESCO World Heritage Buddha birthplace site); ethnically mixed with Muslim, Yadav, Tharu and hill-migrant communities, and a fast-growing urban economy.",
+    "ethnic_groups": [
+      "Muslim",
+      "Yadav",
+      "Tharu",
+      "Hill-migrant communities"
+    ],
+    "headquarters": "Bhairahawa (Siddharthanagar)",
+    "languages": [
+      "Nepali",
+      "Awadhi/Bhojpuri",
+      "Tharu"
+    ],
+    "population_2021": 1121957
+  },
+  "SALYAN": {
+    "area_km2": 1462,
+    "culture_note": "Karnali-region hill district with Chhetri, Magar, Brahmin and Dalit communities; agrarian and historically underdeveloped, with some Maoist-era organizing history.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Magar",
+      "Brahmin",
+      "Dalit"
+    ],
+    "headquarters": "Salyan",
+    "languages": [
+      "Nepali",
+      "Magar"
+    ],
+    "population_2021": 238515
+  },
+  "SANKHUWASABHA": {
+    "area_km2": 3480,
+    "culture_note": "Diverse hill-to-high-mountain district around the Makalu region with Rai, Bhotia/Sherpa and Chhetri/Brahmin populations; tourism and conservation-area (Makalu-Barun) land-use questions are locally relevant.",
+    "ethnic_groups": [
+      "Rai",
+      "Sherpa/Bhotia",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Khandbari",
+    "languages": [
+      "Nepali",
+      "Rai languages",
+      "Sherpa"
+    ],
+    "population_2021": 158041
+  },
+  "SAPTARI": {
+    "area_km2": 1363,
+    "culture_note": "Maithili-speaking eastern Tarai district with Yadav, Muslim and Dalit communities prominent; strong Madhesh-based party presence historically.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Dalit (Madhesi)",
+      "Tharu"
+    ],
+    "headquarters": "Rajbiraj",
+    "languages": [
+      "Maithili",
+      "Nepali"
+    ],
+    "population_2021": 706255
+  },
+  "SARLAHI": {
+    "area_km2": 1259,
+    "culture_note": "Tarai district straddling the Bhojpuri-Maithili linguistic transition zone; Yadav, Muslim and Dalit communities are prominent, and Madhesh-based party politics are strong.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Tharu",
+      "Dalit (Madhesi)"
+    ],
+    "headquarters": "Malangwa",
+    "languages": [
+      "Bhojpuri",
+      "Maithili",
+      "Nepali"
+    ],
+    "population_2021": 862470
+  },
+  "SINDHULI": {
+    "area_km2": 2491,
+    "culture_note": "Hill/inner-Tarai transitional district with Tamang, Chhetri/Brahmin, Majhi and Newar populations; largely agrarian with limited industrial development.",
+    "ethnic_groups": [
+      "Tamang",
+      "Chhetri/Brahmin",
+      "Majhi",
+      "Newar"
+    ],
+    "headquarters": "Sindhulimadhi",
+    "languages": [
+      "Nepali",
+      "Tamang"
+    ],
+    "population_2021": 300026
+  },
+  "SINDHUPALCHOK": {
+    "area_km2": 2542,
+    "culture_note": "Tamang-majority hill district (Tamsaling region) that was one of the areas most severely damaged in the 2015 earthquake; reconstruction, very high foreign labor out-migration, and periodic Tamang identity/autonomy politics are all locally relevant.",
+    "ethnic_groups": [
+      "Tamang",
+      "Chhetri/Brahmin",
+      "Sherpa"
+    ],
+    "headquarters": "Chautara",
+    "languages": [
+      "Nepali",
+      "Tamang"
+    ],
+    "population_2021": 262624
+  },
+  "SIRAHA": {
+    "area_km2": 1188,
+    "culture_note": "Maithili-speaking Tarai district, ethnically mixed with Yadav, Muslim, Dalit and some Rajbanshi communities; Madhesh movement politics are significant here.",
+    "ethnic_groups": [
+      "Yadav",
+      "Muslim",
+      "Dalit (Madhesi)",
+      "Rajbanshi"
+    ],
+    "headquarters": "Siraha",
+    "languages": [
+      "Maithili",
+      "Nepali"
+    ],
+    "population_2021": 739953
+  },
+  "SOLUKHUMBU": {
+    "area_km2": 3312,
+    "culture_note": "Home to the Sherpa community and the Everest/Khumbu region; Sherpa cultural identity, Tibetan Buddhist monastic institutions, and a mountaineering-tourism economy dominate local life, alongside a substantial Rai population in lower Solu.",
+    "ethnic_groups": [
+      "Sherpa",
+      "Rai",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Salleri",
+    "languages": [
+      "Nepali",
+      "Sherpa (Tibetic)"
+    ],
+    "population_2021": 104851
+  },
+  "SUNSARI": {
+    "area_km2": 1257,
+    "culture_note": "Includes Dharan and Itahari, fast-growing urban centers; population mixes hill migrants, Rajbanshi and other indigenous Tarai groups, and Madhesi communities, giving it more mixed, less single-identity-movement politics than core Madhesh districts.",
+    "ethnic_groups": [
+      "Hill-migrant Chhetri/Brahmin",
+      "Rajbanshi",
+      "Madhesi communities",
+      "Newar"
+    ],
+    "headquarters": "Inaruwa",
+    "languages": [
+      "Nepali",
+      "Maithili",
+      "Rajbanshi"
+    ],
+    "population_2021": 926962
+  },
+  "SURKHET": {
+    "area_km2": 2451,
+    "culture_note": "Karnali Province's capital district (Birendranagar), a regional migration and commercial hub for the wider Karnali region; ethnically mixed with Chhetri/Brahmin, Magar and Tharu populations, it is comparatively more developed than most of the province.",
+    "ethnic_groups": [
+      "Chhetri/Brahmin",
+      "Magar",
+      "Tharu"
+    ],
+    "headquarters": "Birendranagar",
+    "languages": [
+      "Nepali"
+    ],
+    "population_2021": 415126
+  },
+  "SYANGJA": {
+    "area_km2": 1164,
+    "culture_note": "Hill district with Chhetri/Brahmin, Magar and Gurung populations; high rates of foreign labor migration and a largely agrarian, terraced-hillside economy.",
+    "ethnic_groups": [
+      "Chhetri/Brahmin",
+      "Magar",
+      "Gurung"
+    ],
+    "headquarters": "Putalibazar",
+    "languages": [
+      "Nepali",
+      "Magar"
+    ],
+    "population_2021": 253024
+  },
+  "TANAHU": {
+    "area_km2": 1546,
+    "culture_note": "Hill district with Chhetri/Brahmin, Magar and Gurung populations and a historic Newar trading presence in towns like Bandipur; the Marsyangdi/Seti river valleys are economically significant, notably for hydropower.",
+    "ethnic_groups": [
+      "Chhetri/Brahmin",
+      "Magar",
+      "Gurung",
+      "Newar"
+    ],
+    "headquarters": "Damauli",
+    "languages": [
+      "Nepali",
+      "Gurung"
+    ],
+    "population_2021": 321153
+  },
+  "TAPLEJUNG": {
+    "area_km2": 3646,
+    "culture_note": "Nepal's northeasternmost district and a heartland of the historic Limbuwan region (Kirat Limbu identity); also home to Sherpa/Bhotia communities near Kanchenjunga. Remote and underdeveloped despite growing trekking tourism.",
+    "ethnic_groups": [
+      "Limbu (Kirat)",
+      "Sherpa/Bhotia",
+      "Rai",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Phungling",
+    "languages": [
+      "Nepali",
+      "Limbu"
+    ],
+    "population_2021": 120590
+  },
+  "TEHRATHUM": {
+    "area_km2": 679,
+    "culture_note": "Small hill district with a significant Limbu/Kirat population alongside Chhetri/Brahmin and Rai communities; shares in eastern-hills Kirat indigenous politics.",
+    "ethnic_groups": [
+      "Limbu",
+      "Rai",
+      "Chhetri/Brahmin"
+    ],
+    "headquarters": "Myanglung",
+    "languages": [
+      "Nepali",
+      "Limbu"
+    ],
+    "population_2021": 88731
+  },
+  "UDAYAPUR": {
+    "area_km2": 2063,
+    "culture_note": "Transitional hill/inner-Tarai district with a notably mixed population; Katari and Gaighat are local commercial centers and no single ethnic-political bloc dominates. NOTE: this district was not present in the district-name list supplied by the requester (which appears to total 76, not 77) — verify it is actually a key in the source geojson before relying on this entry.",
+    "ethnic_groups": [
+      "Tharu",
+      "Rai",
+      "Chhetri/Brahmin",
+      "Danuwar/Majhi",
+      "Tamang"
+    ],
+    "headquarters": "Gaighat (Triyuga)",
+    "languages": [
+      "Nepali",
+      "Tharu",
+      "Rai languages"
+    ],
+    "population_2021": 340721
+  },
+  "WESTERN RUKUM": {
+    "area_km2": 1213,
+    "culture_note": "Together with Rolpa and Eastern Rukum, one of the core areas of the 1996-2006 Maoist insurgency. Per 2021 census data Chhetri form the largest single group (about half the population), with a locally significant Magar/Kham Magar population and Kami (Dalit) communities; communist/Maoist political loyalties remain comparatively strong.",
+    "ethnic_groups": [
+      "Chhetri",
+      "Magar (Kham Magar)",
+      "Dalit (Kami)"
+    ],
+    "headquarters": "Musikot",
+    "languages": [
+      "Nepali",
+      "Kham Magar"
+    ],
+    "population_2021": 166740
+  }
+}

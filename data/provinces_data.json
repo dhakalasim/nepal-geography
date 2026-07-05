@@ -1,0 +1,79 @@
+{
+  "1": {
+    "official_name": "Koshi Province",
+    "former_name": "Province No. 1",
+    "capital": "Biratnagar",
+    "area_km2": 25905,
+    "population_2021": 4961412,
+    "districts_count": 14,
+    "ethnic_groups": ["Hill Janajati (Rai, Limbu, Sherpa)", "Chhetri/Brahmin", "Madhesi communities (Jhapa, Morang, Sunsari plains)", "Newar", "Dalit"],
+    "languages": ["Nepali", "Limbu", "Rai (Bantawa and other Kirati languages)", "Maithili"],
+    "culture_note": "Home to the Kirat indigenous nationalities (Rai and Limbu), who maintain a distinct pre-Hindu Kirat religious and cultural identity and have long pushed for a 'Limbuwan' autonomous region — a live federalism/identity issue in provincial politics. The eastern Tarai belt (Jhapa, Morang, Sunsari) is agriculturally rich, more urbanized, and politically distinct from the Kirati hill districts."
+  },
+  "2": {
+    "official_name": "Madhesh Province",
+    "former_name": "Province No. 2",
+    "capital": "Janakpur",
+    "area_km2": 9661,
+    "population_2021": 6114600,
+    "districts_count": 8,
+    "ethnic_groups": ["Madhesi (Yadav, Kayastha, Teli, Sah and other Tarai castes)", "Muslim community (notably in Rautahat, Sarlahi, Kapilvastu-adjacent areas)", "Dalit (Tarai Dalit castes)", "Tharu (smaller pockets)"],
+    "languages": ["Maithili", "Bhojpuri", "Nepali", "Urdu (among Muslim communities)"],
+    "culture_note": "Smallest province by area but among the most densely populated; entirely Tarai plains with no hill or mountain territory. Politically defined by the Madhesh movement, which since 2007-08 has demanded proportional representation, citizenship reform, and greater federal autonomy for Madhesi communities — regional Madhesh-centric parties remain a major force here, distinct from the hill-dominated national parties."
+  },
+  "3": {
+    "official_name": "Bagmati Province",
+    "former_name": "Province No. 3",
+    "capital": "Hetauda",
+    "area_km2": 20300,
+    "population_2021": 6116866,
+    "districts_count": 13,
+    "ethnic_groups": ["Newar (Kathmandu Valley core)", "Chhetri/Brahmin", "Tamang (hill districts: Rasuwa, Sindhupalchok, Nuwakot, Dhading)", "Tharu and migrant settlers (Chitwan)", "Chepang (Makwanpur/Dhading, one of Nepal's most marginalized groups)"],
+    "languages": ["Nepali", "Nepal Bhasa (Newar)", "Tamang"],
+    "culture_note": "Contains Kathmandu, Lalitpur and Bhaktapur — the Newar cultural heartland, with a distinct language, Vajrayana Buddhist/Hindu syncretic tradition, and festivals (Indra Jatra, Machindranath Rath Jatra) that carry real local political weight. Although Hetauda is the constitutional capital, Kathmandu (the federal capital) dominates the province's politics and economy, making Bagmati the most nationally-watched province."
+  },
+  "4": {
+    "official_name": "Gandaki Province",
+    "former_name": "Province No. 4",
+    "capital": "Pokhara",
+    "area_km2": 21504,
+    "population_2021": 2466427,
+    "districts_count": 11,
+    "ethnic_groups": ["Gurung", "Magar", "Chhetri/Brahmin", "Thakali (Mustang)", "Newar (urban centers)"],
+    "languages": ["Nepali", "Gurung", "Magar"],
+    "culture_note": "Mountainous province historically associated with Gurkha military recruitment (Gurung and Magar communities), giving it an outsized role in remittance economics and diaspora politics (UK/India/Gulf/Malaysia). Pokhara is Nepal's tourism capital; Janajati identity and indigenous-rights politics (Gurung and Magar organizations) are more prominent here than caste-based Madhesi/Tarai politics."
+  },
+  "5": {
+    "official_name": "Lumbini Province",
+    "former_name": "Province No. 5",
+    "capital": "Deukhuri (Dang); Butwal serves as the interim/de facto administrative seat",
+    "area_km2": 22288,
+    "population_2021": 5122078,
+    "districts_count": 12,
+    "ethnic_groups": ["Tharu (indigenous Tarai population)", "Magar (Rolpa, Pyuthan, Eastern Rukum hills)", "Madhesi communities (Rupandehi, Kapilvastu)", "Chhetri/Brahmin (hill districts)"],
+    "languages": ["Nepali", "Tharu", "Awadhi", "Magar"],
+    "culture_note": "Home to Lumbini (Rupandehi), the birthplace of the Buddha — a major religious and diplomatic asset for the province. Rolpa, Rukum (East) and Pyuthan were the historic epicenter of the 1996-2006 Maoist insurgency, and Maoist-descended parties retain a strong base there. Tharu indigenous-rights movements (Tharuhat autonomy demands) are also a significant local political current, especially in Dang and Banke/Bardiya-adjacent areas."
+  },
+  "6": {
+    "official_name": "Karnali Province",
+    "former_name": "Province No. 6",
+    "capital": "Birendranagar (Surkhet)",
+    "area_km2": 27984,
+    "population_2021": 1688412,
+    "districts_count": 10,
+    "ethnic_groups": ["Khas-Arya (Chhetri, Thakuri, Brahmin)", "Dalit (notably high share, among the highest of any province)", "Small Janajati populations (Bhotia/Himalayan communities in Humla, Dolpa, Mugu)"],
+    "languages": ["Nepali", "Local Tibeto-Burman dialects in the high Himalayan districts (Humla, Dolpa, Mugu)"],
+    "culture_note": "Nepal's largest province by area but smallest by population — remote, mountainous, and the country's poorest and most food-insecure region by most development indices, with chronic seasonal labor out-migration to India. Political attention here centers on infrastructure neglect, road access, and food security; caste-based marginalization of Dalits is also a persistent and politically salient issue."
+  },
+  "7": {
+    "official_name": "Sudurpashchim Province",
+    "former_name": "Province No. 7",
+    "capital": "Godawari (Kailali); Dhangadhi is the province's largest city and functions as the de facto administrative hub",
+    "area_km2": 19999,
+    "population_2021": 2694783,
+    "districts_count": 9,
+    "ethnic_groups": ["Chhetri/Brahmin", "Tharu (Kailali, Kanchanpur plains)", "Doteli/Achhami hill communities", "Dalit"],
+    "languages": ["Nepali", "Doteli", "Tharu"],
+    "culture_note": "Far-western Nepal, combining hill districts with a distinct Doteli linguistic-cultural identity and Tarai districts (Kailali, Kanchanpur) with a significant Tharu population and overlapping Tharuhat autonomy demands. Historically the most politically and economically neglected part of the country relative to Kathmandu, a grievance that regularly surfaces in provincial politics."
+  }
+}
